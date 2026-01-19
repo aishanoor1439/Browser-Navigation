@@ -1,0 +1,7 @@
+C:\Users\aisha_ppxjc2l\source\repos\BrowserNavigation\bin\Debug\BrowserNavigation.exe.config
+C:\Users\aisha_ppxjc2l\source\repos\BrowserNavigation\bin\Debug\BrowserNavigation.exe
+C:\Users\aisha_ppxjc2l\source\repos\BrowserNavigation\bin\Debug\BrowserNavigation.pdb
+C:\Users\aisha_ppxjc2l\source\repos\BrowserNavigation\obj\Debug\BrowserNavigation.csproj.AssemblyReference.cache
+C:\Users\aisha_ppxjc2l\source\repos\BrowserNavigation\obj\Debug\BrowserNavigation.csproj.CoreCompileInputs.cache
+C:\Users\aisha_ppxjc2l\source\repos\BrowserNavigation\obj\Debug\BrowserNavigation.exe
+C:\Users\aisha_ppxjc2l\source\repos\BrowserNavigation\obj\Debug\BrowserNavigation.pdb
